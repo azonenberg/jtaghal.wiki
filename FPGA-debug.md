@@ -2,14 +2,14 @@ All JTAG-capable FPGAs we're aware of support at least 2 instructions (USER1/USE
 
 We define the following discovery protocol for runtime in-system debug over JTAG.
 
-# DEBUG_IDCODE register (USER1 instruction or equivalent)
+# DEBUG_IDCODE / USER1
 
 This register is a 32-bit read-only value hard-wired at implementation time.
 
 * VENDOR_ID (DEBUG_IDCODE[31:8]): Identifies the person or organization who specified this debug protocol. This is not necessarily the implementer of the interface core or the SoC vendor.
 * PROTO_ID (DEBUG_IDCODE[7:0]): Identifies the particular debug protocol and version of the core in use.
 
-# DEBUG_DATA register (USER2 instruction or equivalent)
+# DEBUG_DATA / USER2
 
 The meaning and functionality of this register are specified by the specific debug protocol in use.
 
