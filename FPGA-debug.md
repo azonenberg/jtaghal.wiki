@@ -16,5 +16,5 @@ The meaning and functionality of this register are specified by the specific deb
 # Vendor/protocol ID table
 
 * 24'h42445A ("ADZ"): Andrew Zonenberg
-  * 8'h00: Antikernel NoC interface
+  * 8'h00: [Antikernel NoC interface](https://github.com/azonenberg/antikernel/wiki/JTAG-Tunnel)
   * 8'h01: SPI indirect programming
